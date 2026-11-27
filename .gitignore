@@ -1,0 +1,11 @@
+# personal data the app writes next to itself
+learned.txt
+learned-fixes.txt
+typing-habits.txt
+skip-apps.txt
+skip-apps-windows.txt
+kwin-active-window.js
+log.txt
+*.bak*
+*.tmp
+__pycache__/
